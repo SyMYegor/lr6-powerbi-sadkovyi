@@ -1,0 +1,701 @@
+﻿Segment,Country,Product,Year,Sales
+Government,Canada,Carretera,2014,32370.00
+Government,Germany,Carretera,2014,26420.00
+Midmarket,France,Carretera,2014,32670.00
+Midmarket,Germany,Carretera,2014,13320.00
+Midmarket,Mexico,Carretera,2014,37050.00
+Government,Germany,Carretera,2014,529550.00
+Midmarket,Germany,Montana,2014,13815.00
+Channel Partners,Canada,Montana,2014,30216.00
+Government,France,Montana,2014,37980.00
+Channel Partners,Germany,Montana,2014,18540.00
+Midmarket,Mexico,Montana,2014,37050.00
+Enterprise,Canada,Montana,2014,333187.50
+Small Business,Mexico,Montana,2014,287400.00
+Government,Germany,Montana,2014,15022.00
+Enterprise,Canada,Montana,2013,43125.00
+Midmarket,United States of America,Montana,2014,9225.00
+Government,Canada,Paseo,2014,5840.00
+Midmarket,Mexico,Paseo,2014,14610.00
+Channel Partners,Canada,Paseo,2014,30216.00
+Government,Germany,Paseo,2014,352100.00
+Channel Partners,Germany,Paseo,2014,4404.00
+Government,Mexico,Paseo,2014,6181.00
+Midmarket,France,Paseo,2013,8235.00
+Small Business,Mexico,Paseo,2013,236400.00
+Midmarket,Mexico,Paseo,2014,37080.00
+Government,United States of America,Paseo,2014,8001.00
+Government,Canada,Paseo,2013,603750.00
+Channel Partners,United States of America,Paseo,2013,10944.00
+Midmarket,Canada,Paseo,2013,32280.00
+Government,Canada,Paseo,2014,36340.00
+Government,Germany,Paseo,2014,529550.00
+Government,Mexico,Velo,2014,10451.00
+Enterprise,France,Velo,2014,225500.00
+Channel Partners,Germany,Velo,2014,25932.00
+Government,Germany,Velo,2014,352100.00
+Channel Partners,Germany,Velo,2014,18540.00
+Enterprise,United States of America,Velo,2014,352625.00
+Enterprise,Canada,Velo,2013,43125.00
+Small Business,Canada,VTT,2014,600300.00
+Channel Partners,Germany,VTT,2014,34056.00
+Midmarket,France,VTT,2014,32670.00
+Midmarket,Germany,VTT,2014,13320.00
+Government,France,VTT,2013,534450.00
+Small Business,France,VTT,2014,645300.00
+Government,Canada,VTT,2014,36340.00
+Government,France,Amarilla,2014,962500.00
+Channel Partners,United States of America,Amarilla,2014,23436.00
+Enterprise,Germany,Amarilla,2014,527437.50
+Government,France,Amarilla,2014,37980.00
+Government,Germany,Amarilla,2014,11802.00
+Channel Partners,United States of America,Amarilla,2014,25692.00
+Government,United States of America,Amarilla,2014,8001.00
+Midmarket,United States of America,Amarilla,2014,9225.00
+Government,France,Paseo,2014,27338.85
+Midmarket,France,Paseo,2014,34095.60
+Government,France,Paseo,2014,7137.90
+Government,France,Velo,2014,4428.27
+Government,Canada,VTT,2014,9189.18
+Channel Partners,United States of America,Carretera,2014,22073.04
+Government,Mexico,Carretera,2014,419265.00
+Government,United States of America,Carretera,2014,17525.97
+Channel Partners,Canada,Carretera,2014,17166.60
+Enterprise,United States of America,Carretera,2013,40837.50
+Channel Partners,France,Carretera,2014,31731.48
+Channel Partners,Germany,Carretera,2013,9100.08
+Small Business,Mexico,Carretera,2013,146718.00
+Government,Mexico,Carretera,2014,484060.50
+Government,France,Carretera,2014,746707.50
+Midmarket,Mexico,Montana,2014,32877.90
+Small Business,United States of America,Montana,2014,683397.00
+Government,France,Montana,2014,27234.90
+Government,Canada,Montana,2014,12681.90
+Small Business,United States of America,Montana,2013,741906.00
+Enterprise,United States of America,Montana,2013,82046.25
+Midmarket,United States of America,Paseo,2014,22482.90
+Government,United States of America,Paseo,2014,31133.02
+Enterprise,United States of America,Paseo,2014,89966.25
+Enterprise,France,Paseo,2014,97391.25
+Enterprise,Mexico,Paseo,2014,225596.25
+Midmarket,Germany,Paseo,2014,11092.95
+Channel Partners,Germany,Paseo,2013,9100.08
+Small Business,United States of America,Paseo,2014,862785.00
+Government,France,Paseo,2014,746707.50
+Government,France,Velo,2014,76507.20
+Government,Mexico,Velo,2014,2508.66
+Enterprise,Canada,Velo,2014,114221.25
+Enterprise,United States of America,Velo,2013,82046.25
+Government,Canada,Velo,2013,14497.56
+Government,Germany,VTT,2014,1822.59
+Government,Canada,VTT,2014,326922.75
+Enterprise,United States of America,VTT,2014,89966.25
+Enterprise,France,VTT,2014,97391.25
+Small Business,Germany,VTT,2014,292842.00
+Small Business,Mexico,VTT,2013,146718.00
+Government,Mexico,VTT,2014,484060.50
+Enterprise,France,VTT,2014,215820.00
+Channel Partners,United States of America,Amarilla,2013,23629.32
+Midmarket,France,Amarilla,2013,4766.85
+Enterprise,Canada,Carretera,2014,90956.25
+Channel Partners,Canada,Carretera,2014,15229.20
+Small Business,Germany,Carretera,2013,62916.00
+Government,France,Carretera,2013,14714.70
+Government,Canada,Carretera,2014,978236.00
+Channel Partners,United States of America,Montana,2014,13429.92
+Government,United States of America,Montana,2014,30693.60
+Channel Partners,Mexico,Montana,2014,8114.40
+Enterprise,Mexico,Montana,2013,203350.00
+Midmarket,Canada,Paseo,2014,34736.10
+Small Business,France,Paseo,2014,269892.00
+Small Business,Germany,Paseo,2014,508032.00
+Channel Partners,United States of America,Paseo,2014,13429.92
+Enterprise,Mexico,Paseo,2014,81095.00
+Channel Partners,Canada,Paseo,2014,15229.20
+Enterprise,Germany,Paseo,2013,99102.50
+Enterprise,Mexico,Paseo,2013,262762.50
+Channel Partners,France,Paseo,2013,20991.60
+Small Business,Canada,Paseo,2014,563304.00
+Government,Canada,Paseo,2014,978236.00
+Enterprise,Canada,Paseo,2014,334302.50
+Midmarket,United States of America,Paseo,2013,28297.50
+Government,United States of America,Paseo,2013,13809.18
+Channel Partners,France,Paseo,2014,12406.80
+Channel Partners,Mexico,Paseo,2014,12747.84
+Government,United States of America,Velo,2014,30693.60
+Government,Germany,Velo,2013,1017338.00
+Government,Germany,Velo,2014,986811.00
+Enterprise,Germany,Velo,2013,99102.50
+Enterprise,Mexico,Velo,2013,262762.50
+Channel Partners,France,Velo,2014,12406.80
+Government,Mexico,Velo,2013,10662.40
+Channel Partners,Mexico,Velo,2014,12747.84
+Enterprise,Mexico,VTT,2014,81095.00
+Small Business,Germany,VTT,2013,62916.00
+Government,Germany,VTT,2014,986811.00
+Enterprise,Canada,VTT,2014,334302.50
+Government,United States of America,VTT,2013,91238.00
+Government,Mexico,VTT,2013,665420.00
+Small Business,Germany,Amarilla,2014,76146.00
+Small Business,Mexico,Amarilla,2014,323694.00
+Enterprise,Germany,Amarilla,2014,278810.00
+Government,Germany,Amarilla,2013,1017338.00
+Government,United States of America,Amarilla,2014,24225.60
+Government,France,Amarilla,2014,18443.60
+Small Business,Canada,Amarilla,2014,563304.00
+Enterprise,France,Carretera,2014,514524.38
+Government,Germany,Carretera,2014,50052.00
+Small Business,Germany,Carretera,2014,200499.00
+Channel Partners,United States of America,Carretera,2014,22663.08
+Channel Partners,Canada,Carretera,2013,10569.12
+Government,Germany,Montana,2014,13294.82
+Channel Partners,France,Montana,2014,22127.64
+Government,France,Montana,2014,3693.76
+Government,Germany,Montana,2013,610081.50
+Enterprise,France,Montana,2014,156048.75
+Enterprise,Germany,Montana,2014,206852.50
+Small Business,France,Paseo,2014,708439.50
+Enterprise,Canada,Paseo,2014,215097.50
+Channel Partners,France,Paseo,2014,22127.64
+Small Business,Germany,Paseo,2014,200499.00
+Enterprise,Germany,Paseo,2014,190362.50
+Channel Partners,United States of America,Paseo,2014,15940.98
+Enterprise,Canada,Paseo,2014,243591.25
+Midmarket,Germany,Paseo,2013,28299.75
+Enterprise,France,Paseo,2014,156048.75
+Enterprise,Germany,Paseo,2014,206852.50
+Enterprise,Canada,Velo,2014,243591.25
+Small Business,United States of America,VTT,2014,827604.00
+Channel Partners,Mexico,VTT,2014,22302.24
+Enterprise,Germany,VTT,2014,190362.50
+Small Business,Canada,VTT,2014,545334.00
+Government,Mexico,VTT,2014,557459.00
+Midmarket,Germany,VTT,2013,28299.75
+Government,Canada,Carretera,2014,16121.40
+Government,Mexico,Paseo,2013,11950.40
+Government,Canada,Velo,2014,74699.70
+Channel Partners,Germany,VTT,2014,28855.56
+Midmarket,Mexico,Montana,2014,29246.40
+Midmarket,Mexico,Paseo,2014,29246.40
+Midmarket,France,Paseo,2013,32558.40
+Government,United States of America,Velo,2013,14131.20
+Government,Canada,Carretera,2013,19158.72
+Small Business,Germany,Carretera,2014,582048.00
+Government,United States of America,Carretera,2014,92064.00
+Midmarket,Canada,Montana,2014,28324.80
+Small Business,Germany,Montana,2014,535392.00
+Government,Canada,Montana,2013,19158.72
+Small Business,Germany,Montana,2014,582048.00
+Enterprise,Mexico,Montana,2014,136560.00
+Government,Canada,Paseo,2014,28566.72
+Enterprise,Germany,Paseo,2014,95400.00
+Small Business,Germany,Paseo,2014,407376.00
+Small Business,United States of America,Paseo,2014,840384.00
+Government,United States of America,Paseo,2014,1159200.00
+Enterprise,France,Paseo,2014,358560.00
+Midmarket,Canada,Paseo,2014,3139.20
+Government,Canada,Paseo,2014,39820.80
+Government,United States of America,Paseo,2014,20275.20
+Midmarket,United States of America,Paseo,2013,9662.40
+Midmarket,Mexico,Paseo,2013,21801.60
+Government,United States of America,Paseo,2014,92064.00
+Enterprise,Mexico,Paseo,2014,136560.00
+Channel Partners,United States of America,Velo,2014,16876.80
+Government,Canada,Velo,2013,50803.20
+Government,France,Velo,2014,731472.00
+Channel Partners,France,VTT,2014,9976.32
+Government,United States of America,VTT,2013,117264.00
+Government,France,VTT,2014,731472.00
+Midmarket,Mexico,VTT,2013,21801.60
+Government,Mexico,Amarilla,2014,626640.00
+Enterprise,Mexico,Amarilla,2014,128880.00
+Government,Germany,Amarilla,2014,640752.00
+Midmarket,United States of America,Amarilla,2013,9662.40
+Government,Canada,Amarilla,2013,597408.00
+Government,Germany,Montana,2013,7707.35
+Government,Germany,Paseo,2014,9123.80
+Government,Canada,Paseo,2013,15620.85
+Government,Mexico,Paseo,2014,17881.85
+Channel Partners,Canada,Paseo,2014,27713.40
+Channel Partners,Canada,Velo,2014,27713.40
+Government,Mexico,VTT,2014,17881.85
+Government,Mexico,Amarilla,2014,11191.95
+Channel Partners,Mexico,Amarilla,2014,12802.20
+Government,Germany,Amarilla,2013,7707.35
+Channel Partners,France,Carretera,2014,21261.00
+Channel Partners,Germany,Carretera,2014,12722.40
+Government,France,Carretera,2014,29697.00
+Small Business,United States of America,Carretera,2014,282435.00
+Government,Germany,Carretera,2013,6756.40
+Midmarket,Mexico,Carretera,2014,39771.75
+Government,United States of America,Carretera,2014,3790.50
+Government,France,Carretera,2014,16538.55
+Government,France,Montana,2014,460346.25
+Enterprise,United States of America,Montana,2014,430706.25
+Government,Mexico,Montana,2013,239400.00
+Channel Partners,Germany,Montana,2014,26698.80
+Small Business,Mexico,Montana,2013,313500.00
+Government,France,Paseo,2014,24757.00
+Enterprise,United States of America,Paseo,2014,355300.00
+Enterprise,France,Paseo,2014,283218.75
+Small Business,Mexico,Paseo,2014,457995.00
+Government,United States of America,Paseo,2014,15474.55
+Small Business,United States of America,Paseo,2014,282435.00
+Government,United States of America,Paseo,2014,200165.00
+Midmarket,France,Paseo,2014,37335.00
+Government,Canada,Paseo,2013,408310.00
+Government,Canada,Paseo,2013,26391.00
+Enterprise,United States of America,Paseo,2014,102243.75
+Enterprise,France,Paseo,2013,83600.00
+Government,Canada,Paseo,2013,34238.00
+Government,United States of America,Paseo,2014,50597.00
+Government,France,Paseo,2013,14204.40
+Midmarket,Germany,Paseo,2013,30153.00
+Midmarket,United States of America,Velo,2014,7908.75
+Midmarket,Mexico,Velo,2014,40769.25
+Enterprise,Germany,Velo,2014,95831.25
+Government,United States of America,Velo,2014,200165.00
+Government,United States of America,Velo,2014,53808.00
+Government,France,Velo,2014,30001.00
+Enterprise,United States of America,Velo,2014,102243.75
+Enterprise,France,Velo,2013,83600.00
+Government,France,Velo,2013,19627.00
+Small Business,Germany,Velo,2014,356250.00
+Government,Canada,VTT,2013,26391.00
+Government,United States of America,VTT,2013,24035.00
+Government,Germany,VTT,2013,43643.00
+Government,United States of America,VTT,2014,50597.00
+Government,United States of America,VTT,2014,3790.50
+Government,France,VTT,2014,16538.55
+Government,Germany,Amarilla,2014,448875.00
+Government,Canada,Amarilla,2014,183540.00
+Government,Canada,Amarilla,2013,408310.00
+Small Business,Germany,Amarilla,2014,356250.00
+Midmarket,France,Paseo,2014,53594.10
+Government,United States of America,Carretera,2014,21009.00
+Midmarket,Canada,Carretera,2014,40100.40
+Channel Partners,Mexico,Carretera,2014,6339.36
+Channel Partners,Canada,Carretera,2013,25932.72
+Midmarket,United States of America,Carretera,2014,28623.00
+Government,United States of America,Carretera,2013,1730.54
+Enterprise,Germany,Carretera,2013,104222.50
+Government,Mexico,Montana,2014,322420.00
+Government,Germany,Montana,2014,480340.00
+Government,France,Montana,2013,9231.74
+Channel Partners,United States of America,Montana,2014,30715.44
+Government,France,Paseo,2014,492184.00
+Channel Partners,Canada,Paseo,2013,25932.72
+Government,United States of America,Paseo,2013,239183.00
+Enterprise,Canada,Velo,2014,111860.00
+Enterprise,United States of America,Velo,2014,323712.50
+Midmarket,Germany,Velo,2014,21573.00
+Government,France,Velo,2014,492184.00
+Government,Mexico,Velo,2014,9856.84
+Small Business,France,Velo,2013,344322.00
+Government,France,Velo,2013,683004.00
+Midmarket,Canada,VTT,2014,40100.40
+Government,Mexico,VTT,2014,9856.84
+Small Business,France,VTT,2013,344322.00
+Government,Mexico,VTT,2013,21112.40
+Small Business,Canada,VTT,2013,686952.00
+Enterprise,France,Amarilla,2014,233531.25
+Government,Mexico,Amarilla,2014,552391.00
+Government,United States of America,Amarilla,2013,239183.00
+Government,France,Amarilla,2013,9231.74
+Government,France,Amarilla,2013,683004.00
+Government,France,Montana,2013,33031.60
+Midmarket,United States of America,Paseo,2014,30991.80
+Midmarket,Germany,Paseo,2014,24576.30
+Midmarket,United States of America,Paseo,2014,16257.30
+Government,France,Paseo,2013,33031.60
+Government,Germany,Velo,2014,18818.80
+Government,Mexico,Velo,2014,8771.14
+Midmarket,United States of America,VTT,2014,16257.30
+Channel Partners,Mexico,Carretera,2014,8113.32
+Channel Partners,Canada,Carretera,2014,21025.44
+Government,Mexico,Carretera,2013,34112.40
+Channel Partners,Mexico,Montana,2014,26114.40
+Channel Partners,France,Montana,2014,26136.72
+Government,France,Paseo,2013,6711.81
+Midmarket,Canada,Velo,2014,17604.90
+Government,Canada,Velo,2014,7388.85
+Government,United States of America,Velo,2014,3560.97
+Government,Canada,Velo,2014,10298.82
+Channel Partners,France,VTT,2014,19401.66
+Channel Partners,Germany,VTT,2013,24719.40
+Government,Canada,VTT,2014,10298.82
+Government,Canada,Amarilla,2014,7388.85
+Government,United States of America,Carretera,2014,573205.50
+Small Business,France,Carretera,2014,124992.00
+Small Business,France,Carretera,2014,608499.00
+Government,France,Montana,2014,36753.60
+Small Business,France,Montana,2014,608499.00
+Enterprise,Germany,Montana,2013,290625.00
+Small Business,Canada,Paseo,2014,474858.00
+Small Business,France,Paseo,2014,124992.00
+Enterprise,Germany,Paseo,2014,408386.25
+Midmarket,France,Paseo,2014,29308.95
+Midmarket,United States of America,Paseo,2013,40887.45
+Government,France,Paseo,2014,28551.00
+Small Business,Germany,Paseo,2013,313317.00
+Small Business,Canada,Paseo,2013,391716.00
+Channel Partners,Mexico,Paseo,2013,30835.08
+Government,Germany,Paseo,2013,13833.75
+Small Business,France,Velo,2014,462861.00
+Government,Mexico,Velo,2014,11327.40
+Enterprise,Germany,Velo,2014,242613.75
+Government,France,Velo,2014,36753.60
+Government,United States of America,Velo,2013,26430.60
+Small Business,United States of America,Velo,2014,382788.00
+Government,Germany,Velo,2013,10936.80
+Channel Partners,Canada,VTT,2014,36208.62
+Small Business,France,VTT,2014,267561.00
+Small Business,Mexico,VTT,2014,766413.00
+Enterprise,Canada,Amarilla,2014,191231.25
+Government,France,Amarilla,2014,936138.00
+Enterprise,Germany,Amarilla,2013,115552.50
+Government,Canada,Amarilla,2014,20794.80
+Small Business,United States of America,Amarilla,2014,382788.00
+Government,Canada,Montana,2014,3142.72
+Government,United States of America,Montana,2014,23588.80
+Government,Canada,Paseo,2014,1655.08
+Government,United States of America,Amarilla,2014,23588.80
+Enterprise,Mexico,Carretera,2014,177100.00
+Midmarket,France,Carretera,2014,6762.00
+Government,Mexico,Carretera,2014,438564.00
+Midmarket,France,Montana,2014,34513.80
+Government,Canada,Montana,2014,13027.20
+Government,Germany,Montana,2014,11868.00
+Small Business,France,Montana,2014,431112.00
+Small Business,Canada,Montana,2013,354108.00
+Midmarket,Germany,Montana,2014,9811.80
+Enterprise,Mexico,Paseo,2014,128110.00
+Government,Germany,Paseo,2014,8107.96
+Government,Germany,Paseo,2014,7051.80
+Government,Germany,Paseo,2014,25134.40
+Small Business,Mexico,Paseo,2014,678960.00
+Government,United States of America,Paseo,2014,4366.32
+Government,Germany,Paseo,2014,10291.12
+Government,Germany,Paseo,2013,15513.96
+Government,Germany,Paseo,2014,35585.60
+Government,Mexico,Paseo,2014,55071.20
+Government,Germany,Paseo,2013,691012.00
+Government,Mexico,Paseo,2013,12532.24
+Government,Mexico,Paseo,2014,438564.00
+Channel Partners,Canada,Velo,2014,6601.92
+Government,United States of America,Velo,2014,18721.08
+Government,Germany,Velo,2014,15056.72
+Small Business,France,Velo,2013,106536.00
+Small Business,Mexico,Velo,2014,175260.00
+Government,France,VTT,2014,184989.00
+Government,Germany,VTT,2014,15056.72
+Government,France,VTT,2014,122682.00
+Government,Germany,VTT,2014,135884.00
+Small Business,Canada,VTT,2014,588984.00
+Small Business,United States of America,VTT,2013,223008.00
+Government,Canada,Amarilla,2014,13027.20
+Government,United States of America,Amarilla,2014,18721.08
+Government,Germany,Amarilla,2014,25134.40
+Small Business,Mexico,Amarilla,2014,678960.00
+Government,Germany,Amarilla,2014,27968.00
+Midmarket,Germany,Amarilla,2014,9811.80
+Channel Partners,Mexico,Amarilla,2013,15180.00
+Small Business,Mexico,Amarilla,2014,175260.00
+Government,United States of America,VTT,2014,8031.60
+Small Business,Canada,Carretera,2014,298662.00
+Channel Partners,Mexico,Carretera,2013,4007.64
+Small Business,Canada,Montana,2014,1038082.50
+Government,France,Montana,2014,530621.00
+Small Business,France,Montana,2013,87906.00
+Channel Partners,Canada,Montana,2014,25345.32
+Enterprise,France,Montana,2013,211233.75
+Government,Canada,Montana,2013,10262.07
+Enterprise,United States of America,Montana,2014,318158.75
+Small Business,Germany,Montana,2013,91182.00
+Small Business,Mexico,Paseo,2014,700245.00
+Government,Mexico,Paseo,2014,769814.50
+Midmarket,United States of America,Paseo,2014,50163.75
+Small Business,Canada,Paseo,2014,298662.00
+Midmarket,France,Paseo,2014,16748.55
+Channel Partners,Mexico,Paseo,2013,4007.64
+Small Business,France,Paseo,2014,361452.00
+Channel Partners,Germany,Paseo,2013,19383.00
+Enterprise,United States of America,Paseo,2014,318158.75
+Midmarket,Mexico,Velo,2014,3344.25
+Small Business,Canada,Velo,2014,1035625.50
+Government,Germany,Velo,2014,416279.50
+Enterprise,Canada,Velo,2014,64496.25
+Enterprise,Mexico,Velo,2014,240012.50
+Government,Canada,Velo,2014,404176.50
+Channel Partners,United States of America,VTT,2014,21359.52
+Small Business,Germany,VTT,2014,725907.00
+Government,United States of America,VTT,2014,430452.75
+Channel Partners,Germany,VTT,2014,9609.60
+Small Business,United States of America,VTT,2014,509691.00
+Channel Partners,France,VTT,2013,24395.28
+Midmarket,France,VTT,2014,16748.55
+Enterprise,Mexico,VTT,2014,99758.75
+Government,United States of America,Amarilla,2014,659613.50
+Government,Canada,Amarilla,2014,404176.50
+Midmarket,Germany,Amarilla,2013,13240.50
+Government,Mexico,Amarilla,2014,30830.80
+Government,Germany,Carretera,2014,12066.60
+Government,Canada,Carretera,2014,5217.03
+Channel Partners,Germany,Carretera,2014,17253.60
+Government,Mexico,Carretera,2014,3318.77
+Government,United States of America,Paseo,2014,17708.60
+Government,Mexico,Paseo,2014,18891.60
+Government,Germany,Paseo,2014,2293.20
+Channel Partners,France,Velo,2014,21479.64
+Midmarket,Mexico,Velo,2014,35872.20
+Government,Germany,VTT,2014,2293.20
+Government,France,VTT,2013,48812.40
+Government,Mexico,VTT,2014,3318.77
+Government,Mexico,Amarilla,2014,18891.60
+Midmarket,Canada,Amarilla,2014,22256.32
+Channel Partners,France,Amarilla,2013,3341.52
+Channel Partners,United States of America,Carretera,2013,4168.80
+Government,United States of America,Montana,2014,14666.40
+Channel Partners,United States of America,Paseo,2013,4168.80
+Enterprise,United States of America,Carretera,2014,387618.75
+Enterprise,France,Carretera,2013,166725.00
+Government,United States of America,Montana,2014,728595.00
+Enterprise,United States of America,Montana,2013,202950.00
+Midmarket,France,Montana,2014,27972.00
+Government,France,Paseo,2014,35172.00
+Small Business,Mexico,Paseo,2014,159570.00
+Midmarket,France,Paseo,2013,29254.50
+Government,Germany,Paseo,2014,4338.00
+Midmarket,Germany,Velo,2014,9193.50
+Midmarket,Germany,Velo,2014,6885.00
+Midmarket,United States of America,Velo,2014,10665.00
+Government,France,Velo,2014,201285.00
+Enterprise,United States of America,Velo,2014,179550.00
+Small Business,United States of America,Velo,2013,619380.00
+Government,Germany,Velo,2014,4338.00
+Government,Germany,Velo,2014,16789.50
+Enterprise,Canada,Velo,2013,215550.00
+Small Business,France,Velo,2014,230310.00
+Enterprise,Mexico,VTT,2014,38362.50
+Midmarket,Mexico,VTT,2014,8653.50
+Government,United States of America,VTT,2014,884205.00
+Small Business,Mexico,VTT,2014,116640.00
+Small Business,United States of America,VTT,2013,619380.00
+Midmarket,France,VTT,2013,29254.50
+Enterprise,Canada,VTT,2014,284512.50
+Government,Germany,VTT,2013,589050.00
+Enterprise,United States of America,Amarilla,2014,65137.50
+Government,Canada,Amarilla,2014,705600.00
+Small Business,United States of America,Amarilla,2014,808110.00
+Channel Partners,Canada,Amarilla,2014,38021.40
+Government,Mexico,Amarilla,2014,36702.00
+Channel Partners,Germany,Amarilla,2014,27799.20
+Government,Canada,Amarilla,2014,222705.00
+Midmarket,France,Amarilla,2014,27972.00
+Small Business,France,Amarilla,2014,230310.00
+Channel Partners,France,Carretera,2013,12794.64
+Government,France,Paseo,2014,15774.36
+Channel Partners,France,Paseo,2013,12794.64
+Midmarket,Canada,Velo,2014,5126.40
+Channel Partners,Germany,Velo,2014,5040.96
+Government,United States of America,VTT,2014,9837.17
+Channel Partners,Mexico,VTT,2013,10733.40
+Midmarket,United States of America,Amarilla,2014,42713.32
+Channel Partners,Germany,Amarilla,2014,5040.96
+Channel Partners,Canada,Carretera,2014,20687.16
+Government,Germany,Carretera,2014,246708.00
+Small Business,Germany,Carretera,2014,750537.00
+Enterprise,France,Carretera,2014,271561.25
+Midmarket,Canada,Carretera,2013,20826.00
+Government,Mexico,Carretera,2013,16858.38
+Government,Germany,Montana,2014,238609.00
+Government,Germany,Montana,2013,53257.60
+Midmarket,Mexico,Montana,2014,28795.95
+Small Business,Canada,Paseo,2014,233091.00
+Government,Mexico,Paseo,2014,19971.60
+Government,Canada,Paseo,2014,655551.75
+Channel Partners,Canada,Paseo,2014,42997.68
+Channel Partners,France,Paseo,2014,25904.34
+Government,Canada,Paseo,2014,42613.20
+Midmarket,Mexico,Paseo,2014,26486.40
+Enterprise,France,Paseo,2014,271561.25
+Government,Germany,Paseo,2013,53257.60
+Small Business,Canada,Paseo,2014,364722.00
+Government,France,Velo,2013,49929.00
+Midmarket,Mexico,Velo,2013,8744.25
+Government,Mexico,Velo,2013,107156.00
+Government,Canada,Velo,2014,11263.84
+Channel Partners,France,VTT,2014,18519.12
+Enterprise,Mexico,VTT,2014,61632.50
+Government,Canada,VTT,2013,52243.00
+Enterprise,Germany,Amarilla,2014,352106.25
+Government,Mexico,Amarilla,2014,46796.20
+Enterprise,France,Amarilla,2014,159421.25
+Enterprise,Mexico,Amarilla,2013,105353.75
+Government,Mexico,Amarilla,2013,107156.00
+Midmarket,Mexico,Amarilla,2014,28795.95
+Government,United States of America,Paseo,2013,2367.40
+Government,Mexico,Carretera,2014,272888.00
+Enterprise,Canada,Carretera,2013,265760.00
+Enterprise,Mexico,Carretera,2014,237160.00
+Midmarket,Canada,Carretera,2014,35494.80
+Midmarket,United States of America,Montana,2014,8936.40
+Small Business,France,Montana,2014,468072.00
+Government,Mexico,Montana,2014,14907.20
+Government,Canada,Montana,2014,16841.44
+Government,Mexico,Montana,2013,30184.00
+Small Business,France,Montana,2013,313104.00
+Small Business,United States of America,Paseo,2014,922680.00
+Government,Mexico,Paseo,2014,272888.00
+Enterprise,Mexico,Paseo,2014,237160.00
+Government,Mexico,Paseo,2014,15928.00
+Government,Mexico,Paseo,2013,30184.00
+Government,France,Paseo,2014,490952.00
+Small Business,Germany,Paseo,2014,358776.00
+Small Business,Mexico,Paseo,2014,567600.00
+Government,Mexico,Paseo,2014,368676.00
+Midmarket,Mexico,Paseo,2013,5016.00
+Government,Mexico,Paseo,2014,21700.80
+Government,Mexico,Velo,2014,429660.00
+Government,United States of America,Velo,2014,303688.00
+Government,Mexico,Velo,2014,15928.00
+Channel Partners,Canada,VTT,2014,22271.04
+Midmarket,France,VTT,2014,51143.40
+Government,Canada,VTT,2013,191884.00
+Government,United States of America,VTT,2014,303688.00
+Enterprise,United States of America,VTT,2014,262570.00
+Government,Mexico,VTT,2014,21700.80
+Government,United States of America,Amarilla,2014,83160.00
+Government,France,Amarilla,2014,21076.44
+Government,Canada,Amarilla,2014,16841.44
+Midmarket,United States of America,Amarilla,2013,33633.60
+Government,France,Carretera,2014,44378.40
+Channel Partners,Mexico,Montana,2014,28100.16
+Government,Germany,Paseo,2014,26945.60
+Government,France,VTT,2014,9184.56
+Government,Germany,VTT,2014,26945.60
+Channel Partners,Canada,Amarilla,2013,29156.16
+Midmarket,United States of America,Carretera,2014,33499.35
+Midmarket,United States of America,VTT,2014,33499.35
+Government,Canada,Carretera,2014,281053.50
+Government,France,Carretera,2014,545055.00
+Government,Germany,Carretera,2013,7690.80
+Government,United States of America,Montana,2014,299171.25
+Government,United States of America,Montana,2014,7904.82
+Channel Partners,Mexico,Montana,2014,6305.76
+Government,Mexico,Montana,2014,39237.00
+Government,Canada,Montana,2014,21732.60
+Government,United States of America,Paseo,2014,8760.46
+Small Business,Germany,Paseo,2014,210627.00
+Government,United States of America,Paseo,2014,45953.40
+Government,Germany,Paseo,2014,47119.20
+Government,Canada,Paseo,2014,801444.00
+Enterprise,Canada,Paseo,2014,172151.25
+Channel Partners,Mexico,Paseo,2014,5961.24
+Government,France,Paseo,2014,16418.64
+Midmarket,Canada,Paseo,2014,20423.25
+Government,Canada,Paseo,2014,21732.60
+Government,Germany,Paseo,2014,108706.50
+Channel Partners,Germany,Paseo,2014,10575.72
+Midmarket,France,Velo,2014,52167.38
+Government,Canada,Velo,2014,801444.00
+Government,France,Velo,2014,7247.10
+Channel Partners,Mexico,Velo,2014,6305.76
+Midmarket,Germany,Velo,2013,8613.00
+Channel Partners,Mexico,Velo,2014,4280.40
+Small Business,Mexico,Velo,2013,679905.00
+Channel Partners,Germany,Velo,2014,10575.72
+Enterprise,Canada,VTT,2014,172151.25
+Midmarket,Canada,VTT,2014,20423.25
+Enterprise,Canada,Amarilla,2014,180416.25
+Government,France,Amarilla,2014,7247.10
+Channel Partners,Mexico,Amarilla,2014,4280.40
+Channel Partners,Germany,Amarilla,2013,18478.80
+Government,Mexico,Carretera,2014,44358.80
+Government,United States of America,Carretera,2014,29979.60
+Government,United States of America,Carretera,2013,18035.92
+Government,Germany,Carretera,2014,1685.60
+Government,France,Montana,2014,1763.86
+Government,United States of America,Montana,2013,18035.92
+Midmarket,Germany,Paseo,2014,3586.20
+Government,Canada,Paseo,2014,41761.60
+Midmarket,United States of America,Paseo,2014,22794.30
+Channel Partners,France,Paseo,2014,14375.76
+Government,Germany,VTT,2014,1685.60
+Channel Partners,France,Amarilla,2014,14375.76
+Channel Partners,United States of America,Amarilla,2013,20794.80
+Small Business,Mexico,Carretera,2014,206658.00
+Enterprise,France,Carretera,2013,109972.50
+Small Business,Canada,Carretera,2014,385968.00
+Small Business,United States of America,Carretera,2014,260580.00
+Midmarket,Germany,Carretera,2014,19517.70
+Midmarket,Canada,Carretera,2014,29670.00
+Enterprise,Mexico,Carretera,2013,303257.50
+Government,Canada,Montana,2014,670477.50
+Government,Germany,Montana,2014,360899.00
+Government,Canada,Montana,2014,60200.00
+Government,Canada,Montana,2014,2335.76
+Government,Mexico,Montana,2013,10396.54
+Midmarket,Canada,Montana,2014,29670.00
+Government,Mexico,Paseo,2014,4472.00
+Midmarket,Canada,Paseo,2013,31863.00
+Midmarket,Canada,Paseo,2013,22484.70
+Channel Partners,United States of America,Paseo,2014,30072.48
+Government,France,Paseo,2014,10420.62
+Government,Canada,Paseo,2014,210700.00
+Channel Partners,Canada,Paseo,2013,22931.04
+Government,United States of America,Paseo,2014,354277.00
+Government,France,Paseo,2013,578522.00
+Enterprise,Mexico,Velo,2014,169312.50
+Government,United States of America,Velo,2014,10423.20
+Small Business,United States of America,Velo,2014,634680.00
+Small Business,Canada,Velo,2013,69402.00
+Small Business,Germany,Velo,2013,654288.00
+Government,Mexico,VTT,2014,17476.06
+Small Business,United States of America,VTT,2014,655578.00
+Small Business,Canada,VTT,2013,69402.00
+Small Business,Canada,VTT,2014,385968.00
+Small Business,United States of America,VTT,2014,260580.00
+Government,France,VTT,2013,385581.00
+Small Business,Canada,Amarilla,2014,229104.00
+Enterprise,United States of America,Amarilla,2014,305730.00
+Channel Partners,France,Amarilla,2014,25542.00
+Midmarket,Canada,Amarilla,2013,22484.70
+Channel Partners,United States of America,Amarilla,2014,30072.48
+Government,France,Amarilla,2014,10420.62
+Government,Mexico,Amarilla,2013,10396.54
+Midmarket,Mexico,Amarilla,2013,24123.00
+Enterprise,France,Carretera,2014,124737.50
+Enterprise,Germany,Carretera,2014,293993.75
+Enterprise,Germany,Carretera,2014,115281.25
+Small Business,Mexico,Montana,2014,139230.00
+Government,Germany,Paseo,2014,19686.00
+Midmarket,Canada,Paseo,2014,20578.50
+Government,Mexico,Paseo,2014,15083.25
+Government,Mexico,Paseo,2014,848172.50
+Midmarket,Canada,Paseo,2014,32627.25
+Government,United States of America,Paseo,2013,4539.00
+Enterprise,Germany,Paseo,2014,115281.25
+Midmarket,Germany,Paseo,2014,14981.25
+Government,United States of America,Paseo,2013,597082.50
+Government,Mexico,Paseo,2013,639922.50
+Channel Partners,United States of America,Paseo,2014,9322.80
+Government,France,Paseo,2014,4981.00
+Channel Partners,Mexico,Velo,2014,5100.00
+Midmarket,France,Velo,2014,36031.50
+Enterprise,France,Velo,2014,70443.75
+Small Business,United States of America,Velo,2013,656370.00
+Enterprise,United States of America,Velo,2013,259037.50
+Channel Partners,United States of America,Velo,2014,9322.80
+Government,Canada,VTT,2014,14713.50
+Midmarket,Germany,VTT,2014,6273.00
+Government,United States of America,VTT,2013,4539.00
+Midmarket,Germany,VTT,2014,14981.25
+Enterprise,Canada,VTT,2013,313862.50
+Enterprise,Germany,VTT,2014,58650.00
+Government,France,VTT,2014,4981.00
+Small Business,France,Amarilla,2014,631125.00
+Small Business,Mexico,Amarilla,2014,139230.00
+Government,Mexico,Montana,2014,8139.60
+Government,Canada,Paseo,2014,4301.85
+Channel Partners,United States of America,VTT,2014,18421.20
